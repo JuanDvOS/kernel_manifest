@@ -1,16 +1,13 @@
-# Motorola SM6375 kernel manifest
+# Moto G71 5G (`corfur`) Linux 6.1 kernel manifest
 
-Pinned kernel and module sources for Fogos and Rhodep, based on Motorola `MMI-W1UOS36H.35-39-7` (Linux 6.1.145). Kernel, display and graphics retain Motorola history. Fogos and Rhodep module sources share the pinned `motorola-kernel-modules` checkout; retained Fogos drivers are under `legacy/fogos`.
+Pinned kernel and module sources for the Motorola Moto G71 5G (`corfur`, Snapdragon 695 / SM6375), based on Motorola `MMI-W1UOS36H.35-39-7` (Linux 6.1.145) and [Motorola-Sedona61](https://github.com/Motorola-Sedona61/kernel_manifest).
 
 ```sh
-mkdir sedona-kernel
-cd sedona-kernel
-repo init -u https://github.com/Motorola-Sedona61/kernel_manifest.git -b main
+mkdir corfur-kernel
+cd corfur-kernel
+repo init -u https://github.com/JuanDvOS/kernel_manifest.git -b lineage-24.0
 repo sync -c -j8
-./build/setup.sh
-./build.sh FOGOS
+./build.sh CORFUR --llvm /path/to/llvm-18/bin
 ```
 
-For Rhodep, run `./build.sh RHODEP`. Outputs are placed under `prebuilt/FOGOS/6.1` or `prebuilt/RHODEP/6.1`. The manifest links the tested build entrypoint at the workspace root.
-
-[Host setup and Android build guide](https://github.com/Motorola-Sedona61/guide).
+Outputs are written under `prebuilt/CORFUR/6.1/`.
