@@ -3,9 +3,9 @@
   <remote name="juandvos" fetch="https://github.com/JuanDvOS/" />
   <remote name="sedona61" fetch="https://github.com/Motorola-Sedona61/" />
   <default remote="juandvos" revision="refs/heads/lineage-24.0" sync-j="8" sync-c="true" />
-  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="cbe565f693be822392074ee1f86c631fec6f165f" upstream="refs/heads/lineage-24.0" />
+  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="9e09d81da717b7e570760cd22f638020f4f94a04" upstream="refs/heads/lineage-24.0-malmofw" />
   <project name="kernel_motorola_sm6375-6.1-display" path="development/display" remote="sedona61" revision="7206a94604baccf72742bbc9f332dd30eb5dd7b5" upstream="refs/heads/wip" />
-  <project name="kernel_motorola_sm6375-6.1-graphics" path="development/graphics" remote="sedona61" revision="e0cd3af5058c6f26dc1bdd9301e1bfb3502725f2" upstream="refs/heads/sedona-6.1" />
+  <project name="kernel_motorola_sm6375-6.1-graphics" path="development/graphics" remote="juandvos" revision="8e75d59f73b7f3451958000d9afb1db4cb42bfb4" upstream="refs/heads/sedona-6.1-malmofw" />
   <project name="kernel_dsp" path="development/dsp" remote="sedona61" revision="b9d08da935715ae287b05fe87e6a721bdb96f3c8" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_securemsm" path="development/securemsm" remote="sedona61" revision="c3e3a02549f3b9f82b17c87eb5e6b9e2e05a3fd9" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_camera" path="development/mmi-w1uos/camera" remote="sedona61" revision="374751314b4a466410164b2ba10ca984e56dd8b2" upstream="refs/heads/sedona-6.1" />
