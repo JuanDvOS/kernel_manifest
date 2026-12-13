@@ -7,7 +7,7 @@
   <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="f3978ee9626bdfc6c04c0121936dc4e7a07ce945" upstream="refs/heads/lineage-24.0-malmofw-kernelSU" />
   <project name="KernelSU" path="development/KernelSU" remote="kernelsu" revision="fdd2012b811825045f757d6dc502707558f140f7" upstream="refs/tags/v3.3.2" />
   <project name="kernel_motorola_sm6375-6.1-display" path="development/display" remote="sedona61" revision="7206a94604baccf72742bbc9f332dd30eb5dd7b5" upstream="refs/heads/wip" />
-  <project name="kernel_motorola_sm6375-6.1-graphics" path="development/graphics" remote="juandvos" revision="8e75d59f73b7f3451958000d9afb1db4cb42bfb4" upstream="refs/heads/sedona-6.1-malmofw" />
+  <project name="kernel_motorola_sm6375-6.1-graphics" path="development/graphics" remote="juandvos" revision="6a777609fa3f9fe01bd558458018d99d6b326f29" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_dsp" path="development/dsp" remote="sedona61" revision="b9d08da935715ae287b05fe87e6a721bdb96f3c8" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_securemsm" path="development/securemsm" remote="sedona61" revision="c3e3a02549f3b9f82b17c87eb5e6b9e2e05a3fd9" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_camera" path="development/mmi-w1uos/camera" remote="sedona61" revision="374751314b4a466410164b2ba10ca984e56dd8b2" upstream="refs/heads/sedona-6.1" />
