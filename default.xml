@@ -2,8 +2,10 @@
 <manifest>
   <remote name="juandvos" fetch="https://github.com/JuanDvOS/" />
   <remote name="sedona61" fetch="https://github.com/Motorola-Sedona61/" />
+  <remote name="kernelsu" fetch="https://github.com/tiann/" />
   <default remote="juandvos" revision="refs/heads/lineage-24.0" sync-j="8" sync-c="true" />
-  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="9e09d81da717b7e570760cd22f638020f4f94a04" upstream="refs/heads/lineage-24.0-malmofw" />
+  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="f3978ee9626bdfc6c04c0121936dc4e7a07ce945" upstream="refs/heads/lineage-24.0-malmofw-kernelSU" />
+  <project name="KernelSU" path="development/KernelSU" remote="kernelsu" revision="fdd2012b811825045f757d6dc502707558f140f7" upstream="refs/tags/v3.3.2" />
   <project name="kernel_motorola_sm6375-6.1-display" path="development/display" remote="sedona61" revision="7206a94604baccf72742bbc9f332dd30eb5dd7b5" upstream="refs/heads/wip" />
   <project name="kernel_motorola_sm6375-6.1-graphics" path="development/graphics" remote="juandvos" revision="8e75d59f73b7f3451958000d9afb1db4cb42bfb4" upstream="refs/heads/sedona-6.1-malmofw" />
   <project name="kernel_dsp" path="development/dsp" remote="sedona61" revision="b9d08da935715ae287b05fe87e6a721bdb96f3c8" upstream="refs/heads/sedona-6.1" />
